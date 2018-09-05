@@ -1,0 +1,3 @@
+The **Table Builder for CSV** creates HTML table from csv file. It provides pagination and search filter capabilities for created table. Also, you can customize settings of created table and define new captions for columns headers. For using this plugin, you should place your csvfiles in the Wordpress uploads folder.
+
+To use this plugin, after activation of the plugin, you should place [table_builder_for_csv] shortcode in your posts.
